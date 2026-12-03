@@ -12,3 +12,6 @@ Desktop.ini
 .ipynb_checkpoints/
 Premier Projet Python/Notebook Pandas/*/*.csv
 Premier Projet Python/Notebook Pandas/*/*.json
+
+# Node.js : les paquets installés par npm (on les réinstalle avec npm install)
+node_modules/
