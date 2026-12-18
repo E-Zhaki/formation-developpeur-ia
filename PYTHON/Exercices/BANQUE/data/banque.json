@@ -1,0 +1,12 @@
+[
+    {
+        "numero": 1,
+        "titulaire": "Jean",
+        "solde": 220
+    },
+    {
+        "numero": 2,
+        "titulaire": "Julie",
+        "solde": 380
+    }
+]
